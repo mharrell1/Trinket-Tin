@@ -1,1 +1,77 @@
+<<<<<<< HEAD
 # Trinket-Tin
+=======
+# 🎀 Build Your Own Trinket Tin 🎀
+
+An interactive, high-resolution aesthetic web app that allows users to customize, mix-and-match, decorate, archive, and export personalized keepsake trinket tins.
+
+![Build Your Own Trinket Tin](test_tin_alignment.png)
+
+## 🌐 Live Google Cloud Site
+Play with the live web application on Google Cloud:
+👉 **[Build Your Own Trinket Tin Live App](https://storage.googleapis.com/trinket-tin-mharrell/index.html)**
+
+---
+
+## ✨ Features
+
+- **🎨 Mix-and-Match Background Covers**: Select from 22 curated aesthetic cover patterns (pink, yellow, green, blue, and purple themes) or upload your own custom patterns for the top lid, bottom tub, or both.
+- **✨ Drag & Drop Trinkets & Stickers**: Place, drag, rotate (90° or fine knob), scale, layer (bring forward/send backward), duplicate, and delete over 34 unique Y2K, cottagecore, and kawaii trinket stickers.
+- **🪄 Automatic Client-Side Background Removal**: Upload any custom photo or graphic to instantly remove its outer background and convert it into a placeable sticker!
+- **✂️ Position & Zoom Cropper**: Interactive modal to pan, zoom (100%–300%), and position custom uploaded cover patterns for both lid and tub.
+- **💾 Design Archiving**: Save your trinket tin creations directly to your browser's local archive under custom names and load them back onto your canvas anytime.
+- **🖼️ Dual PNG Export**: Export your creation as either:
+  - **Tin Only**: A clean, high-resolution transparent PNG of just your decorated tin.
+  - **Whole Scene**: A full 1024x723 composite picture featuring your decorated tin surrounded by scattered trinkets background artwork.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Core**: HTML5, Vanilla JavaScript (ES6+)
+- **Styling**: Modern CSS3 (CSS Variables, Flexbox, CSS Grid, Glassmorphism, Micro-animations)
+- **Canvas API**: High-resolution 980x980 HTML5 2D Canvas rendering engine
+- **Storage**: Browser LocalStorage API for custom asset and design state persistence
+- **Cloud Hosting**: Google Cloud Storage Static Site Hosting
+
+---
+
+## 📁 Repository Structure
+
+```
+├── index.html              # Main application markup & modal structures
+├── style.css               # Design system & responsive layout styling
+├── app.js                  # Canvas engine, state management & UI event handlers
+├── assets/                 # App assets & catalog
+│   ├── assets.json         # Master asset catalog metadata
+│   ├── empty_tin_base.png  # Base interior tin image
+│   ├── tin_overlay.png     # Metallic rim overlay frame
+│   ├── page_background.png # Base page scattered trinket background
+│   ├── backgrounds/        # 22 default background cover tiles
+│   └── trinkets/           # 34 default trinket sticker PNGs
+└── README.md               # Documentation & setup guide
+```
+
+---
+
+## 🚀 Getting Started Locally
+
+1. **Clone the Repository**:
+   ```bash
+   git clone https://github.com/mharrell1/Trinket-Tin.git
+   cd Trinket-Tin
+   ```
+
+2. **Run Locally**:
+   You can serve the static directory using any HTTP server:
+   ```bash
+   # Python 3
+   python3 -m http.server 8000
+   ```
+   Open `http://localhost:8000` in your web browser.
+
+---
+
+## 📄 License
+Created with ❤️ for trinket lovers and creative tin decorators!
+>>>>>>> 241fc57 (Initial release of Build Your Own Trinket Tin web app)

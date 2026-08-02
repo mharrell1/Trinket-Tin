@@ -1,0 +1,406 @@
+{
+  "title": "assets/title.png",
+  "backgrounds": [
+    {
+      "id": "bg_01",
+      "full": "assets/backgrounds/bg_01.png",
+      "icon": "assets/backgrounds/icon_01.png"
+    },
+    {
+      "id": "bg_02",
+      "full": "assets/backgrounds/bg_02.png",
+      "icon": "assets/backgrounds/icon_02.png"
+    },
+    {
+      "id": "bg_03",
+      "full": "assets/backgrounds/bg_03.png",
+      "icon": "assets/backgrounds/icon_03.png"
+    },
+    {
+      "id": "bg_04",
+      "full": "assets/backgrounds/bg_04.png",
+      "icon": "assets/backgrounds/icon_04.png"
+    },
+    {
+      "id": "bg_05",
+      "full": "assets/backgrounds/bg_05.png",
+      "icon": "assets/backgrounds/icon_05.png"
+    },
+    {
+      "id": "bg_06",
+      "full": "assets/backgrounds/bg_06.png",
+      "icon": "assets/backgrounds/icon_06.png"
+    },
+    {
+      "id": "bg_07",
+      "full": "assets/backgrounds/bg_07.png",
+      "icon": "assets/backgrounds/icon_07.png"
+    },
+    {
+      "id": "bg_08",
+      "full": "assets/backgrounds/bg_08.png",
+      "icon": "assets/backgrounds/icon_08.png"
+    },
+    {
+      "id": "bg_09",
+      "full": "assets/backgrounds/bg_09.png",
+      "icon": "assets/backgrounds/icon_09.png"
+    },
+    {
+      "id": "bg_10",
+      "full": "assets/backgrounds/bg_10.png",
+      "icon": "assets/backgrounds/icon_10.png"
+    },
+    {
+      "id": "bg_11",
+      "full": "assets/backgrounds/bg_11.png",
+      "icon": "assets/backgrounds/icon_11.png"
+    },
+    {
+      "id": "bg_12",
+      "full": "assets/backgrounds/bg_12.png",
+      "icon": "assets/backgrounds/icon_12.png"
+    },
+    {
+      "id": "bg_13",
+      "full": "assets/backgrounds/bg_13.png",
+      "icon": "assets/backgrounds/icon_13.png"
+    },
+    {
+      "id": "bg_14",
+      "full": "assets/backgrounds/bg_14.png",
+      "icon": "assets/backgrounds/icon_14.png"
+    },
+    {
+      "id": "bg_15",
+      "full": "assets/backgrounds/bg_15.png",
+      "icon": "assets/backgrounds/icon_15.png"
+    },
+    {
+      "id": "bg_16",
+      "full": "assets/backgrounds/bg_16.png",
+      "icon": "assets/backgrounds/icon_16.png"
+    },
+    {
+      "id": "bg_17",
+      "full": "assets/backgrounds/bg_17.png",
+      "icon": "assets/backgrounds/icon_17.png"
+    },
+    {
+      "id": "bg_18",
+      "full": "assets/backgrounds/bg_18.png",
+      "icon": "assets/backgrounds/icon_18.png"
+    },
+    {
+      "id": "bg_19",
+      "full": "assets/backgrounds/bg_19.png",
+      "icon": "assets/backgrounds/icon_19.png"
+    },
+    {
+      "id": "bg_20",
+      "full": "assets/backgrounds/bg_20.png",
+      "icon": "assets/backgrounds/icon_20.png"
+    },
+    {
+      "id": "bg_21",
+      "full": "assets/backgrounds/bg_21.png",
+      "icon": "assets/backgrounds/icon_21.png"
+    },
+    {
+      "id": "bg_22",
+      "full": "assets/backgrounds/bg_22.png",
+      "icon": "assets/backgrounds/icon_22.png"
+    }
+  ],
+  "trinkets": [
+    {
+      "id": "official_frog_calico_critter",
+      "name": "Frog Calico Critter",
+      "category": "Accessories",
+      "src": "assets/trinkets/official_frog_calico_critter.png",
+      "width": 214,
+      "height": 401
+    },
+    {
+      "id": "official_headphones",
+      "name": "Headphones",
+      "category": "Accessories",
+      "src": "assets/trinkets/official_headphones.png",
+      "width": 261,
+      "height": 263
+    },
+    {
+      "id": "lip_gloss",
+      "name": "Pink Lip Gloss",
+      "category": "Accessories",
+      "src": "assets/trinkets/lip_gloss.png",
+      "width": 292,
+      "height": 301
+    },
+    {
+      "id": "mirror",
+      "name": "Vanity Mirror",
+      "category": "Accessories",
+      "src": "assets/trinkets/extra_mirror.png",
+      "width": 1585,
+      "height": 1913
+    },
+    {
+      "id": "lipstick",
+      "name": "Red Lipstick",
+      "category": "Accessories",
+      "src": "assets/trinkets/lipstick.png",
+      "width": 75,
+      "height": 276
+    },
+    {
+      "id": "tamagotchi",
+      "name": "Sunflower Tamagotchi",
+      "category": "Accessories",
+      "src": "assets/trinkets/tamagotchi.png",
+      "width": 1020,
+      "height": 877
+    },
+    {
+      "id": "cherry_sticker",
+      "name": "Bow Cherries Sticker",
+      "category": "Stickers",
+      "src": "assets/trinkets/cherry_sticker.png",
+      "width": 317,
+      "height": 334
+    },
+    {
+      "id": "ribbon_bow",
+      "name": "Ribbon Bow",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/ribbon_bow.png",
+      "width": 125,
+      "height": 132
+    },
+    {
+      "id": "green_clover",
+      "name": "Green Clover",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/green_clover.png",
+      "width": 95,
+      "height": 106
+    },
+    {
+      "id": "teal_star",
+      "name": "Teal Glitter Star",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/teal_star.png",
+      "width": 85,
+      "height": 81
+    },
+    {
+      "id": "orange_candy",
+      "name": "Orange Candy",
+      "category": "Charms",
+      "src": "assets/trinkets/orange_candy.png",
+      "width": 209,
+      "height": 61
+    },
+    {
+      "id": "pink_glitter_star",
+      "name": "Pink Glitter Star",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/pink_glitter_star.png",
+      "width": 112,
+      "height": 108
+    },
+    {
+      "id": "red_strawberry",
+      "name": "Red Strawberry",
+      "category": "Charms",
+      "src": "assets/trinkets/red_strawberry.png",
+      "width": 89,
+      "height": 101
+    },
+    {
+      "id": "yellow_star_pillow",
+      "name": "Yellow Star Pillow",
+      "category": "Patches & Pins",
+      "src": "assets/trinkets/yellow_star_pillow.png",
+      "width": 111,
+      "height": 108
+    },
+    {
+      "id": "blue_cassette",
+      "name": "Blue Cassette Tape",
+      "category": "Charms",
+      "src": "assets/trinkets/blue_cassette.png",
+      "width": 155,
+      "height": 115
+    },
+    {
+      "id": "beaded_bracelet",
+      "name": "BFF Beaded Bracelet",
+      "category": "Accessories",
+      "src": "assets/trinkets/beaded_bracelet.png",
+      "width": 155,
+      "height": 193
+    },
+    {
+      "id": "heart_locket",
+      "name": "Silver Heart Locket",
+      "category": "Accessories",
+      "src": "assets/trinkets/heart_locket.png",
+      "width": 203,
+      "height": 136
+    },
+    {
+      "id": "lol_charm",
+      "name": "LOL Phone Charm",
+      "category": "Charms",
+      "src": "assets/trinkets/lol_charm.png",
+      "width": 122,
+      "height": 323
+    },
+    {
+      "id": "smiley_face",
+      "name": "Yellow Smiley Face",
+      "category": "Patches & Pins",
+      "src": "assets/trinkets/smiley_face.png",
+      "width": 140,
+      "height": 136
+    },
+    {
+      "id": "glitter_flower",
+      "name": "Turquoise Glitter Flower",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/glitter_flower.png",
+      "width": 134,
+      "height": 134
+    },
+    {
+      "id": "gold_key",
+      "name": "Gold Key",
+      "category": "Charms",
+      "src": "assets/trinkets/gold_key.png",
+      "width": 70,
+      "height": 166
+    },
+    {
+      "id": "flip_phone",
+      "name": "Pink Flip Phone",
+      "category": "Accessories",
+      "src": "assets/trinkets/flip_phone.png",
+      "width": 138,
+      "height": 195
+    },
+    {
+      "id": "earphones",
+      "name": "White Earphones",
+      "category": "Accessories",
+      "src": "assets/trinkets/earphones.png",
+      "width": 261,
+      "height": 263
+    },
+    {
+      "id": "blue_star_face",
+      "name": "Blue Smiley Star",
+      "category": "Stickers",
+      "src": "assets/trinkets/blue_star_face.png",
+      "width": 101,
+      "height": 112
+    },
+    {
+      "id": "frog_gift_patch",
+      "name": "Party Frog Patch",
+      "category": "Patches & Pins",
+      "src": "assets/trinkets/party_frog_patch.png",
+      "width": 145,
+      "height": 160
+    },
+    {
+      "id": "gold_glitter_star",
+      "name": "Gold Glitter Star",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/gold_glitter_star.png",
+      "width": 109,
+      "height": 102
+    },
+    {
+      "id": "sky_stamp",
+      "name": "Pastel Sky Stamp",
+      "category": "Stickers",
+      "src": "assets/trinkets/sky_stamp.png",
+      "width": 112,
+      "height": 127
+    },
+    {
+      "id": "cat_charm",
+      "name": "Cat Star Charm",
+      "category": "Charms",
+      "src": "assets/trinkets/cat_charm_keychain.png",
+      "width": 126,
+      "height": 198
+    },
+    {
+      "id": "ticket_admit_one",
+      "name": "Pink Ticket",
+      "category": "Stickers",
+      "src": "assets/trinkets/ticket_admit_one.png",
+      "width": 156,
+      "height": 86
+    },
+    {
+      "id": "blue_twin_stars",
+      "name": "Blue Twin Stars",
+      "category": "Ribbons & Stars",
+      "src": "assets/trinkets/blue_twin_stars.png",
+      "width": 127,
+      "height": 84
+    },
+    {
+      "id": "frog_head_patch",
+      "name": "Green Frog Patch",
+      "category": "Patches & Pins",
+      "src": "assets/trinkets/frog_head_patch.png",
+      "width": 131,
+      "height": 120
+    },
+    {
+      "id": "yellow_heart",
+      "name": "Yellow Heart",
+      "category": "Stickers",
+      "src": "assets/trinkets/yellow_heart.png",
+      "width": 102,
+      "height": 86
+    },
+    {
+      "id": "stitched_flower_bear_strawberry",
+      "name": "Flower, Bear & Strawberry Patches",
+      "category": "Patches & Pins",
+      "src": "assets/trinkets/stitched_flower_bear_strawberry.png",
+      "width": 128,
+      "height": 114
+    },
+    {
+      "id": "tulip_crochet_patch",
+      "name": "Oval Crochet Tulip Patch",
+      "category": "Patches & Pins",
+      "src": "assets/trinkets/tulip_crochet_patch.png",
+      "width": 180,
+      "height": 95
+    }
+  ],
+  "tinOverlay": "assets/tin_overlay.png",
+  "topLidWindow": {
+    "x": 214,
+    "y": 56,
+    "w": 552,
+    "h": 364,
+    "rx": 66
+  },
+  "bottomTubWindow": {
+    "x": 214,
+    "y": 456,
+    "w": 552,
+    "h": 442,
+    "rx": 66
+  },
+  "mockupBg": "assets/mockup_bg.png",
+  "emptyTinBase": "assets/empty_tin_base.png"
+}
