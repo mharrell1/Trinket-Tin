@@ -2,8 +2,26 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Build Your Own Trinket Tin</title>
+  <meta name="description" content="Design, decorate, mix-and-match, and export your personalized aesthetic keepsake trinket tin.">
+  <meta name="theme-color" content="#ff75a0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Trinket Tin">
+  <meta name="application-name" content="Trinket Tin">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- PWA Web App Manifest -->
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Icons & Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+
+  <!-- Fonts & Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -39,6 +57,10 @@
       <button id="btn-clear" class="tool-btn danger-btn" title="Clear canvas items">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
         <span>Clear</span>
+      </button>
+      <button id="btn-install-app" class="tool-btn install-btn" title="Download & Install Trinket Tin Web App">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/><path d="M18 5v2m-1-1h2" stroke-linecap="round"/></svg>
+        <span>Install App</span>
       </button>
       <button id="btn-export" class="tool-btn primary-btn" title="Download custom trinket tin PNG">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -238,6 +260,62 @@
 
       <div class="modal-actions">
         <button id="btn-close-archive" class="secondary-btn flex-btn">Close Archive</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Download & Install App Instructions Modal -->
+  <div id="install-guide-modal" class="modal hidden">
+    <div class="modal-content ios-modal-content">
+      <button class="modal-close" id="install-modal-close">&times;</button>
+      <div class="ios-install-header">
+        <img src="assets/icons/icon-192.png" alt="Trinket Tin App Icon" class="ios-app-icon">
+        <div class="ios-header-text">
+          <h3>Download Trinket Tin App</h3>
+          <p class="modal-subtitle">Install as a standalone application on your device</p>
+        </div>
+      </div>
+
+      <!-- Platform Tabs -->
+      <div class="category-tabs export-tabs" id="install-platform-tabs" style="margin: 12px 0;">
+        <button class="tab-btn active" id="tab-inst-desktop" data-platform="desktop">Desktop (Chrome/Edge/Mac)</button>
+        <button class="tab-btn" id="tab-inst-mobile" data-platform="mobile">Mobile (iOS / Safari)</button>
+      </div>
+
+      <!-- Desktop Guide -->
+      <div id="guide-desktop" class="ios-steps">
+        <div class="ios-step">
+          <div class="ios-step-num">1</div>
+          <div class="ios-step-text">Click the <strong>Install Trinket Tin (⊕)</strong> button in your browser's address bar, or click browser menu (⋮) &rarr; <strong>Install App</strong>.</div>
+        </div>
+        <div class="ios-step">
+          <div class="ios-step-num">2</div>
+          <div class="ios-step-text">Click <strong>Install</strong> when the dialog appears.</div>
+        </div>
+        <div class="ios-step">
+          <div class="ios-step-num">3</div>
+          <div class="ios-step-text">Trinket Tin opens in its own window and is placed directly in your <strong>Mac Dock / Windows Launchpad</strong>!</div>
+        </div>
+      </div>
+
+      <!-- Mobile Guide -->
+      <div id="guide-mobile" class="ios-steps hidden">
+        <div class="ios-step">
+          <div class="ios-step-num">1</div>
+          <div class="ios-step-text">Tap the <strong>Share</strong> button <span class="ios-icon-badge">⎘</span> at the bottom of your Safari browser bar.</div>
+        </div>
+        <div class="ios-step">
+          <div class="ios-step-num">2</div>
+          <div class="ios-step-text">Scroll down the menu and tap <strong>Add to Home Screen</strong> <span class="ios-icon-badge">⊞</span>.</div>
+        </div>
+        <div class="ios-step">
+          <div class="ios-step-num">3</div>
+          <div class="ios-step-text">Tap <strong>Add</strong> in the top right corner to save Trinket Tin directly to your Home Screen!</div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="btn-close-install-modal" class="primary-btn flex-btn">Got It!</button>
       </div>
     </div>
   </div>

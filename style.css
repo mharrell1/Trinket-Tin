@@ -62,14 +62,22 @@ body {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.header-actions .tool-btn,
+.header-actions .secondary-btn {
+  width: auto;
+  flex: none;
 }
 
 .tool-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  padding: 8px 14px;
+  padding: 8px 12px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-color);
   background: #ffffff;
@@ -78,6 +86,9 @@ body {
   font-weight: 600;
   font-size: 13px;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  width: auto;
   transition: all 0.2s ease;
 }
 
@@ -108,6 +119,42 @@ body {
   background: #fef2f2;
   color: #ef4444;
   border-color: #fca5a5;
+}
+
+.install-btn {
+  background: linear-gradient(135deg, #fff0f5, #f5f3ff);
+  border: 1.5px solid #ff75a0;
+  color: #ff3366;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(255, 117, 160, 0.2);
+  animation: installPulse 3s infinite ease-in-out;
+}
+
+.install-btn:hover {
+  background: linear-gradient(135deg, #ff75a0, #ff5388);
+  color: #ffffff;
+  border-color: #ff5388;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 117, 160, 0.4);
+}
+
+.install-btn svg {
+  color: currentColor;
+}
+
+@keyframes installPulse {
+  0%, 100% {
+    box-shadow: 0 2px 8px rgba(255, 117, 160, 0.2);
+  }
+  50% {
+    box-shadow: 0 4px 14px rgba(255, 117, 160, 0.45);
+    border-color: #ff3366;
+  }
+}
+
+.hidden {
+  display: none !important;
 }
 
 /* Main Layout */
@@ -892,4 +939,81 @@ body {
   padding: 40px 20px;
   color: var(--text-secondary);
   font-size: 14px;
+}
+
+/* iOS Add to Home Screen Modal */
+.ios-modal-content {
+  width: 440px;
+  padding: 28px 24px;
+}
+
+.ios-install-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.ios-app-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 117, 160, 0.2);
+}
+
+.ios-header-text h3 {
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.ios-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 16px 0 20px 0;
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.ios-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ios-step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent-pink);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ios-step-text {
+  font-size: 13px;
+  color: var(--text-primary);
+  line-height: 1.45;
+}
+
+.ios-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 6px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
 }

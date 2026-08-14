@@ -1,9 +1,6 @@
-<<<<<<< HEAD
-# Trinket-Tin
-=======
 # 🎀 Build Your Own Trinket Tin 🎀
 
-An interactive, high-resolution aesthetic web app that allows users to customize, mix-and-match, decorate, archive, and export personalized keepsake trinket tins.
+An interactive, high-resolution aesthetic web app that allows users to customize, mix-and-match, decorate, archive, and export personalized keepsake trinket tins. Now also installable and downloadable as a Progressive Web Application (PWA) on desktop and mobile devices!
 
 ![Build Your Own Trinket Tin](test_tin_alignment.png)
 
@@ -15,6 +12,7 @@ Play with the live web application on Google Cloud:
 
 ## ✨ Features
 
+- **📱 Installable Web App (PWA)**: Download Trinket Tin directly to your Mac Dock, Windows Start Menu, or iPhone/Android Home Screen for instant offline access and standalone window experience with a custom frog tin app icon.
 - **🎨 Mix-and-Match Background Covers**: Select from 22 curated aesthetic cover patterns (pink, yellow, green, blue, and purple themes) or upload your own custom patterns for the top lid, bottom tub, or both.
 - **✨ Drag & Drop Trinkets & Stickers**: Place, drag, rotate (90° or fine knob), scale, layer (bring forward/send backward), duplicate, and delete over 34 unique Y2K, cottagecore, and kawaii trinket stickers.
 - **🪄 Automatic Client-Side Background Removal**: Upload any custom photo or graphic to instantly remove its outer background and convert it into a placeable sticker!
@@ -28,11 +26,11 @@ Play with the live web application on Google Cloud:
 
 ## 🛠️ Technology Stack
 
-- **Core**: HTML5, Vanilla JavaScript (ES6+)
+- **Core**: HTML5, Vanilla JavaScript (ES6+), Progressive Web App (PWA) Manifest & Service Worker
 - **Styling**: Modern CSS3 (CSS Variables, Flexbox, CSS Grid, Glassmorphism, Micro-animations)
 - **Canvas API**: High-resolution 980x980 HTML5 2D Canvas rendering engine
-- **Storage**: Browser LocalStorage API for custom asset and design state persistence
-- **Cloud Hosting**: Google Cloud Storage Static Site Hosting
+- **Storage**: Browser LocalStorage API & Cache API for offline persistence
+- **Cloud Hosting**: Google Cloud Run & Google Cloud Storage
 
 ---
 
@@ -41,14 +39,19 @@ Play with the live web application on Google Cloud:
 ```
 ├── index.html              # Main application markup & modal structures
 ├── style.css               # Design system & responsive layout styling
-├── app.js                  # Canvas engine, state management & UI event handlers
+├── app.js                  # Canvas engine, state management, PWA install handlers
+├── sw.js                   # Service Worker for offline asset caching
+├── manifest.webmanifest    # PWA Web App Manifest
 ├── assets/                 # App assets & catalog
+│   ├── icons/              # Multi-resolution PWA app icons & favicons
 │   ├── assets.json         # Master asset catalog metadata
 │   ├── empty_tin_base.png  # Base interior tin image
 │   ├── tin_overlay.png     # Metallic rim overlay frame
 │   ├── page_background.png # Base page scattered trinket background
 │   ├── backgrounds/        # 22 default background cover tiles
 │   └── trinkets/           # 34 default trinket sticker PNGs
+├── Dockerfile              # Container definition for Cloud Run
+├── nginx.conf              # Production Nginx web server configuration
 └── README.md               # Documentation & setup guide
 ```
 
@@ -74,4 +77,3 @@ Play with the live web application on Google Cloud:
 
 ## 📄 License
 Created with ❤️ for trinket lovers and creative tin decorators!
->>>>>>> 241fc57 (Initial release of Build Your Own Trinket Tin web app)

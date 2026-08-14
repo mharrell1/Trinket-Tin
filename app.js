@@ -155,6 +155,10 @@ document.addEventListener('DOMContentLoaded', () => {
       for (const trinket of assetsData.trinkets) {
         preloadImage(trinket.src);
       }
+      // Check for deep links / shortcut URLs (e.g. ?view=archive)
+      if (window.location.search.includes('view=archive')) {
+        setTimeout(openArchiveModal, 300);
+      }
     } catch (err) {
       console.error('Failed to initialize Trinket Tin app:', err);
     }
@@ -692,6 +696,96 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target === archiveModal) closeArchiveModal();
       });
     }
+
+    // --- PWA Installation & Offline Support ---
+    let deferredInstallPrompt = null;
+    const btnInstallApp = document.getElementById('btn-install-app');
+    const installGuideModal = document.getElementById('install-guide-modal');
+    const installModalClose = document.getElementById('install-modal-close');
+    const btnCloseInstallModal = document.getElementById('btn-close-install-modal');
+    const installPlatformTabs = document.getElementById('install-platform-tabs');
+    const guideDesktop = document.getElementById('guide-desktop');
+    const guideMobile = document.getElementById('guide-mobile');
+
+    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    const isIos = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+
+    function openInstallGuideModal(preferMobile = false) {
+      if (installPlatformTabs && guideDesktop && guideMobile) {
+        const desktopTab = document.getElementById('tab-inst-desktop');
+        const mobileTab = document.getElementById('tab-inst-mobile');
+        if (preferMobile || isIos) {
+          desktopTab?.classList.remove('active');
+          mobileTab?.classList.add('active');
+          guideDesktop.classList.add('hidden');
+          guideMobile.classList.remove('hidden');
+        } else {
+          desktopTab?.classList.add('active');
+          mobileTab?.classList.remove('active');
+          guideDesktop.classList.remove('hidden');
+          guideMobile.classList.add('hidden');
+        }
+      }
+      if (installGuideModal) installGuideModal.classList.remove('hidden');
+    }
+
+    function closeInstallGuideModal() {
+      if (installGuideModal) installGuideModal.classList.add('hidden');
+    }
+
+    if (installModalClose) installModalClose.addEventListener('click', closeInstallGuideModal);
+    if (btnCloseInstallModal) btnCloseInstallModal.addEventListener('click', closeInstallGuideModal);
+    if (installGuideModal) {
+      installGuideModal.addEventListener('click', (e) => {
+        if (e.target === installGuideModal) closeInstallGuideModal();
+      });
+    }
+
+    if (installPlatformTabs) {
+      installPlatformTabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('.tab-btn');
+        if (!btn) return;
+        const platform = btn.dataset.platform;
+        installPlatformTabs.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+        if (platform === 'mobile') {
+          guideDesktop?.classList.add('hidden');
+          guideMobile?.classList.remove('hidden');
+        } else {
+          guideDesktop?.classList.remove('hidden');
+          guideMobile?.classList.add('hidden');
+        }
+      });
+    }
+
+    if (isStandalone) {
+      if (btnInstallApp) btnInstallApp.classList.add('hidden');
+    } else {
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+      });
+    }
+
+    if (btnInstallApp) {
+      btnInstallApp.addEventListener('click', async () => {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          const { outcome } = await deferredInstallPrompt.userChoice;
+          if (outcome === 'accepted') {
+            btnInstallApp.classList.add('hidden');
+          }
+          deferredInstallPrompt = null;
+        } else {
+          openInstallGuideModal(isIos);
+        }
+      });
+    }
+
+    window.addEventListener('appinstalled', () => {
+      if (btnInstallApp) btnInstallApp.classList.add('hidden');
+      deferredInstallPrompt = null;
+      closeInstallGuideModal();
+    });
 
     const toggleLeftBtn = document.getElementById('toggle-left-sidebar');
     const toggleRightBtn = document.getElementById('toggle-right-sidebar');
@@ -1486,4 +1580,17 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   init();
+
+  // Service Worker Registration for Offline Capabilities & PWA
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then((reg) => {
+          console.log('✨ Trinket Tin Service Worker active:', reg.scope);
+        })
+        .catch((err) => {
+          console.warn('Trinket Tin Service Worker registration error:', err);
+        });
+    });
+  }
 });
