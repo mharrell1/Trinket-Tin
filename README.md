@@ -24,6 +24,29 @@ Play with the live web application on Google Cloud:
 
 ---
 
+## 📲 How to Download & Install (PWA)
+
+Trinket Tin is a full Progressive Web Application (PWA). You can install it on any device to use as a native app with offline support:
+
+### 💻 Desktop (Chrome, Edge, Brave - Mac & Windows)
+1. Open the [Live App](https://storage.googleapis.com/trinket-tin-mharrell/index.html) in your browser.
+2. Click the **📲 Install App** button in the header toolbar, or click the **Install icon** in the right side of the browser address bar.
+3. Click **Install** in the popup prompt.
+4. Trinket Tin will launch in its own standalone window and be added to your Mac Dock / Launchpad or Windows Start Menu!
+
+### 📱 iOS / iPhone / iPad (Safari)
+1. Open the [Live App](https://storage.googleapis.com/trinket-tin-mharrell/index.html) in **Safari**.
+2. Tap the **Share** button (the square icon with an arrow pointing up at the bottom of the screen).
+3. Scroll down and tap **"Add to Home Screen"**.
+4. Tap **Add** in the top right corner. The cute frog trinket tin app icon will now appear on your home screen!
+
+### 🤖 Android (Chrome)
+1. Open the [Live App](https://storage.googleapis.com/trinket-tin-mharrell/index.html) in **Chrome**.
+2. Tap the **📲 Install App** button in the header or open the Chrome menu (three dots `⋮`) and tap **"Install app"** or **"Add to Home Screen"**.
+3. Tap **Install** to add Trinket Tin to your app drawer and home screen.
+
+---
+
 ## 🛠️ Technology Stack
 
 - **Core**: HTML5, Vanilla JavaScript (ES6+), Progressive Web App (PWA) Manifest & Service Worker
